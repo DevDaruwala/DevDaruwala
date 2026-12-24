@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Dev 👋</h1>
+<img src="banner.svg" alt="Dev Panchal - AI Engineering, GenAI, Agentic AI, Data Scientist (Deep Learning), Data Analysis" width="100%">
 
 <p align="center">
   <b>AI Engineering · GenAI · Agentic AI · Data Scientist (Deep Learning) · Data Analysis</b><br>

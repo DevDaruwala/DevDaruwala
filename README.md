@@ -19,14 +19,16 @@ I build AI systems that explain themselves: local LLMs, retrieval (RAG) and agen
 
 ## 🚀 Featured project: EU Product Risk Analyst
 
-Reads a product listing and flags the likely hazards, the EU law involved and what a human should check first. Every claim points back to the exact sentence it came from.
+Reads a product listing and flags the likely risk types, the EU law involved and what a human should check first. A model decides, a model writes, code checks.
+
+<a href="https://github.com/DevDaruwala/E-Commerce_Agentic_Audit"><img src="https://raw.githubusercontent.com/DevDaruwala/E-Commerce_Agentic_Audit/main/reports/figures/linkedin/1_system.png" alt="System architecture" width="600"></a>
 
 - Built on about 17,000 real EU Safety Gate (RAPEX) alerts
-- Right EU law predicted 92% of the time on held-out alerts
-- Time-based splits, a sealed test set and pre-registered experiments
-- Runs fully local on a 6 GB laptop GPU
+- Right risk type in 2 suggestions 92.6% of the time, right EU law 97% (development split)
+- Investigator agent with strict tool budgets and code guards
+- Time-based splits, a sealed test set and pass rules written before each run
 
-**Stack:** Python · LangGraph · LangChain · ChromaDB · PyTorch · Ollama · Pydantic
+**Stack:** Python · PyTorch · LangGraph · LangChain · ChromaDB · PaddleOCR · Pydantic
 
 👉 [View the code](https://github.com/DevDaruwala/E-Commerce_Agentic_Audit)
 
@@ -36,7 +38,7 @@ Reads a product listing and flags the likely hazards, the EU law involved and wh
 
 | Project | What it does | Stack |
 |---|---|---|
-| [EU Product Risk Analyst](https://github.com/DevDaruwala/E-Commerce_Agentic_Audit) | Flags product hazards and the relevant EU law, with evidence | Python, LangGraph, LangChain, ChromaDB, PyTorch, Ollama |
+| [EU Product Risk Analyst](https://github.com/DevDaruwala/E-Commerce_Agentic_Audit) | Flags product hazards and the relevant EU law, with evidence | Python, LangGraph, LangChain, ChromaDB, PyTorch, PaddleOCR |
 | [Wind Energy Software & Cyber Dashboard](https://github.com/DevDaruwala/wind-energy-software-cyber-dashboard) · [live](https://devdaruwala.github.io/wind-energy-software-cyber-dashboard/) | PMO analytics from real public data: live dashboard, Excel tracker, 60-measure Power BI model | Python, Power BI, DAX |
 | [Radiation Monitor](https://github.com/DevDaruwala/bigdata-radiation-monitor) | Real-time pipeline for global radiation sensor data (Safecast) | Python |
 

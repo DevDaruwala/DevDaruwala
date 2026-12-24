@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Dev 👋</h1>
 
 <p align="center">
-  <b>AI Engineering · GenAI · Agentic AI · Data</b><br>
+  <b>AI Engineering · GenAI · Agentic AI · Data Scientist (Deep Learning) · Data Analysis</b><br>
   M.Sc. Data Science @ TU Hamburg · Hamburg, Germany
 </p>
 
